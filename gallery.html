@@ -1,0 +1,832 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Photo Gallery | Bright Future International School</title>
+
+    <meta name="description" content="Explore school campus photographs, events, sports activities, classrooms and memorable moments at Bright Future International School.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">B</span>
+
+                <span>
+                    Bright Future
+                    <small>International School</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="academics.html">Academics</a>
+                <a href="admission.html">Admissions</a>
+                <a href="facilities.html">Facilities</a>
+                <a href="teachers.html">Teachers</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="events.html">Events</a>
+                <a href="contact.html">Contact</a>
+
+                <a href="admission.html" class="nav-btn">
+                    Apply Now
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+
+        <div class="container page-banner-content">
+
+            <span class="hero-label">
+                OUR MEMORIES & MOMENTS
+            </span>
+
+            <h1>School Photo Gallery</h1>
+
+            <p>
+                Explore the special moments, achievements,
+                celebrations and everyday experiences
+                of our school community.
+            </p>
+
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Gallery</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="section-padding">
+
+        <div class="container gallery-intro">
+
+            <span class="section-label">
+                CAPTURING MEMORIES
+            </span>
+
+            <h2>
+                Every Picture Tells a Story
+            </h2>
+
+            <p>
+                From classroom activities and school celebrations
+                to sports competitions and special events,
+                our gallery captures the memorable experiences
+                that make school life meaningful.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO GALLERY -->
+    <section class="section-padding academics">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    EXPLORE OUR PHOTOS
+                </span>
+
+                <h2>Our School Moments</h2>
+
+                <p>
+                    Browse photographs from different
+                    activities and events.
+                </p>
+
+            </div>
+
+
+            <!-- FILTER BUTTONS -->
+            <div class="gallery-filters">
+
+                <button class="gallery-filter active"
+                        data-filter="all">
+                    All Photos
+                </button>
+
+                <button class="gallery-filter"
+                        data-filter="events">
+                    Events
+                </button>
+
+                <button class="gallery-filter"
+                        data-filter="sports">
+                    Sports
+                </button>
+
+                <button class="gallery-filter"
+                        data-filter="classrooms">
+                    Classrooms
+                </button>
+
+                <button class="gallery-filter"
+                        data-filter="activities">
+                    Activities
+                </button>
+
+                <button class="gallery-filter"
+                        data-filter="campus">
+                    Campus
+                </button>
+
+            </div>
+
+
+            <!-- GALLERY GRID -->
+            <div class="gallery-grid" id="galleryGrid">
+
+
+                <!-- EVENTS -->
+                <div class="gallery-item"
+                     data-category="events"
+                     data-title="Annual School Function">
+
+                    <img src="images/gallery-1.jpg"
+                         alt="Annual school function">
+
+                    <div class="gallery-overlay">
+                        <span>Annual School Function</span>
+                        <small>Events</small>
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item"
+                     data-category="events"
+                     data-title="Cultural Celebration">
+
+                    <img src="images/gallery-2.jpg"
+                         alt="School cultural celebration">
+
+                    <div class="gallery-overlay">
+                        <span>Cultural Celebration</span>
+                        <small>Events</small>
+                    </div>
+
+                </div>
+
+
+                <!-- SPORTS -->
+                <div class="gallery-item"
+                     data-category="sports"
+                     data-title="Annual Sports Day">
+
+                    <img src="images/gallery-3.jpg"
+                         alt="Students participating in sports day">
+
+                    <div class="gallery-overlay">
+                        <span>Annual Sports Day</span>
+                        <small>Sports</small>
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item"
+                     data-category="sports"
+                     data-title="Outdoor Sports Activities">
+
+                    <img src="images/gallery-4.jpg"
+                         alt="Students playing outdoor sports">
+
+                    <div class="gallery-overlay">
+                        <span>Outdoor Sports Activities</span>
+                        <small>Sports</small>
+                    </div>
+
+                </div>
+
+
+                <!-- CLASSROOMS -->
+                <div class="gallery-item"
+                     data-category="classrooms"
+                     data-title="Interactive Classroom">
+
+                    <img src="images/gallery-5.jpg"
+                         alt="Students learning in classroom">
+
+                    <div class="gallery-overlay">
+                        <span>Interactive Classroom</span>
+                        <small>Classrooms</small>
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item"
+                     data-category="classrooms"
+                     data-title="Computer Learning">
+
+                    <img src="images/gallery-6.jpg"
+                         alt="Students learning computers">
+
+                    <div class="gallery-overlay">
+                        <span>Computer Learning</span>
+                        <small>Classrooms</small>
+                    </div>
+
+                </div>
+
+
+                <!-- ACTIVITIES -->
+                <div class="gallery-item"
+                     data-category="activities"
+                     data-title="Science Exhibition">
+
+                    <img src="images/gallery-7.jpg"
+                         alt="Student science exhibition">
+
+                    <div class="gallery-overlay">
+                        <span>Science Exhibition</span>
+                        <small>Activities</small>
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item"
+                     data-category="activities"
+                     data-title="Art and Craft Activity">
+
+                    <img src="images/gallery-8.jpg"
+                         alt="Students doing art and craft">
+
+                    <div class="gallery-overlay">
+                        <span>Art and Craft Activity</span>
+                        <small>Activities</small>
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item"
+                     data-category="activities"
+                     data-title="Educational Competition">
+
+                    <img src="images/gallery-9.jpg"
+                         alt="Students participating in competition">
+
+                    <div class="gallery-overlay">
+                        <span>Educational Competition</span>
+                        <small>Activities</small>
+                    </div>
+
+                </div>
+
+
+                <!-- CAMPUS -->
+                <div class="gallery-item"
+                     data-category="campus"
+                     data-title="School Campus">
+
+                    <img src="images/gallery-10.jpg"
+                         alt="School campus building">
+
+                    <div class="gallery-overlay">
+                        <span>School Campus</span>
+                        <small>Campus</small>
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item"
+                     data-category="campus"
+                     data-title="School Library">
+
+                    <img src="images/gallery-11.jpg"
+                         alt="School library">
+
+                    <div class="gallery-overlay">
+                        <span>School Library</span>
+                        <small>Campus</small>
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item"
+                     data-category="events"
+                     data-title="School Celebration">
+
+                    <img src="images/gallery-12.jpg"
+                         alt="Students celebrating at school">
+
+                    <div class="gallery-overlay">
+                        <span>School Celebration</span>
+                        <small>Events</small>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+            <p class="gallery-note">
+                Replace the sample photographs with
+                actual school photographs before publishing.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- VIDEO GALLERY -->
+    <section class="section-padding">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    WATCH OUR MEMORIES
+                </span>
+
+                <h2>Video Highlights</h2>
+
+                <p>
+                    Experience school activities through
+                    videos and special moments.
+                </p>
+
+            </div>
+
+
+            <div class="video-gallery-grid">
+
+                <div class="video-card">
+
+                    <div class="video-placeholder">
+
+                        <span>▶</span>
+
+                        <div>
+                            <h3>Annual Function</h3>
+                            <p>School cultural performances</p>
+                        </div>
+
+                    </div>
+
+                    <div class="video-card-content">
+                        <h3>Annual Function Highlights</h3>
+                        <p>
+                            Memorable performances and
+                            celebrations from our school.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="video-card">
+
+                    <div class="video-placeholder">
+
+                        <span>▶</span>
+
+                        <div>
+                            <h3>Sports Day</h3>
+                            <p>Energy, teamwork and achievements</p>
+                        </div>
+
+                    </div>
+
+                    <div class="video-card-content">
+                        <h3>Sports Day Highlights</h3>
+                        <p>
+                            Watch our students participate
+                            in exciting sports activities.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="video-note">
+                Add your actual school video links or
+                video files to activate this section.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LIGHTBOX POPUP -->
+    <div class="gallery-lightbox"
+         id="galleryLightbox"
+         aria-hidden="true"
+         role="dialog"
+         aria-modal="true"
+         aria-label="Photo viewer">
+
+        <button class="lightbox-close"
+                id="lightboxClose"
+                aria-label="Close image viewer">
+            &times;
+        </button>
+
+        <button class="lightbox-nav lightbox-prev"
+                id="lightboxPrev"
+                aria-label="Previous image">
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+
+            <img src=""
+                 id="lightboxImage"
+                 alt="">
+
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxCounter"></p>
+            </div>
+
+        </div>
+
+        <button class="lightbox-nav lightbox-next"
+                id="lightboxNext"
+                aria-label="Next image">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <!-- CTA -->
+    <section class="admission-cta section-padding">
+
+        <div class="container cta-content">
+
+            <span class="section-label">
+                BECOME PART OF OUR STORY
+            </span>
+
+            <h2>Create Beautiful Memories With Us</h2>
+
+            <p>
+                Discover an educational environment
+                filled with learning, activities,
+                celebrations and opportunities.
+            </p>
+
+            <a href="admission.html" class="btn btn-primary">
+                Apply for Admission →
+            </a>
+
+            <a href="contact.html" class="btn btn-outline">
+                Contact Us
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+                <h2>Bright Future</h2>
+
+                <p>
+                    Building knowledge, character and confidence
+                    for a better tomorrow.
+                </p>
+            </div>
+
+
+            <div>
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="academics.html">Academics</a>
+                <a href="admission.html">Admissions</a>
+            </div>
+
+
+            <div>
+                <h3>Contact Details</h3>
+
+                <p>Ahmedabad, Gujarat</p>
+                <p>info@yourschool.com</p>
+                <p>+91 XXXXX XXXXX</p>
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            <p>
+                © <span id="year"></span>
+                Bright Future International School.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+
+    <!-- GALLERY JAVASCRIPT -->
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const galleryItems = Array.from(
+                document.querySelectorAll(".gallery-item")
+            );
+
+            const filterButtons = document.querySelectorAll(
+                ".gallery-filter"
+            );
+
+            const lightbox = document.getElementById(
+                "galleryLightbox"
+            );
+
+            const lightboxImage = document.getElementById(
+                "lightboxImage"
+            );
+
+            const lightboxTitle = document.getElementById(
+                "lightboxTitle"
+            );
+
+            const lightboxCounter = document.getElementById(
+                "lightboxCounter"
+            );
+
+            const closeButton = document.getElementById(
+                "lightboxClose"
+            );
+
+            const previousButton = document.getElementById(
+                "lightboxPrev"
+            );
+
+            const nextButton = document.getElementById(
+                "lightboxNext"
+            );
+
+            let visibleItems = [...galleryItems];
+
+            let currentIndex = 0;
+
+            let lastFocusedElement = null;
+
+
+            // FILTER GALLERY
+
+            filterButtons.forEach(function (button) {
+
+                button.addEventListener("click", function () {
+
+                    const selectedCategory =
+                        button.dataset.filter;
+
+                    filterButtons.forEach(function (item) {
+                        item.classList.remove("active");
+                    });
+
+                    button.classList.add("active");
+
+                    galleryItems.forEach(function (item) {
+
+                        const category = item.dataset.category;
+
+                        if (
+                            selectedCategory === "all" ||
+                            category === selectedCategory
+                        ) {
+                            item.classList.remove("hidden");
+                        } else {
+                            item.classList.add("hidden");
+                        }
+
+                    });
+
+                    visibleItems = galleryItems.filter(function (item) {
+                        return !item.classList.contains("hidden");
+                    });
+
+                });
+
+            });
+
+
+            // UPDATE LIGHTBOX IMAGE
+
+            function showImage(index) {
+
+                if (!visibleItems.length) return;
+
+                currentIndex =
+                    (index + visibleItems.length) %
+                    visibleItems.length;
+
+                const selectedItem = visibleItems[currentIndex];
+
+                const image = selectedItem.querySelector("img");
+
+                lightboxImage.src = image.src;
+
+                lightboxImage.alt = image.alt;
+
+                lightboxTitle.textContent =
+                    selectedItem.dataset.title;
+
+                lightboxCounter.textContent =
+                    `${currentIndex + 1} / ${visibleItems.length}`;
+
+            }
+
+
+            // OPEN LIGHTBOX
+
+            function openLightbox(index) {
+
+                lastFocusedElement = document.activeElement;
+
+                showImage(index);
+
+                lightbox.classList.add("show");
+
+                lightbox.setAttribute("aria-hidden", "false");
+
+                document.body.classList.add("lightbox-open");
+
+                closeButton.focus();
+
+            }
+
+
+            // CLOSE LIGHTBOX
+
+            function closeLightbox() {
+
+                lightbox.classList.remove("show");
+
+                lightbox.setAttribute("aria-hidden", "true");
+
+                document.body.classList.remove("lightbox-open");
+
+                lightboxImage.src = "";
+
+                if (lastFocusedElement) {
+                    lastFocusedElement.focus();
+                }
+
+            }
+
+
+            // OPEN IMAGE ON CLICK
+
+            galleryItems.forEach(function (item) {
+
+                const image = item.querySelector("img");
+
+                image.setAttribute("tabindex", "0");
+                image.setAttribute("role", "button");
+                image.setAttribute("aria-label",
+                    "View " + item.dataset.title
+                );
+
+                image.addEventListener("click", function () {
+
+                    const index = visibleItems.indexOf(item);
+
+                    if (index !== -1) {
+                        openLightbox(index);
+                    }
+
+                });
+
+                image.addEventListener("keydown", function (event) {
+
+                    if (
+                        event.key === "Enter" ||
+                        event.key === " "
+                    ) {
+                        event.preventDefault();
+
+                        const index = visibleItems.indexOf(item);
+
+                        if (index !== -1) {
+                            openLightbox(index);
+                        }
+                    }
+
+                });
+
+            });
+
+
+            // NEXT IMAGE
+
+            nextButton.addEventListener("click", function () {
+                showImage(currentIndex + 1);
+            });
+
+
+            // PREVIOUS IMAGE
+
+            previousButton.addEventListener("click", function () {
+                showImage(currentIndex - 1);
+            });
+
+
+            // CLOSE BUTTON
+
+            closeButton.addEventListener("click", closeLightbox);
+
+
+            // CLOSE ON BACKGROUND CLICK
+
+            lightbox.addEventListener("click", function (event) {
+
+                if (event.target === lightbox) {
+                    closeLightbox();
+                }
+
+            });
+
+
+            // KEYBOARD CONTROLS
+
+            document.addEventListener("keydown", function (event) {
+
+                if (!lightbox.classList.contains("show")) {
+                    return;
+                }
+
+                if (event.key === "Escape") {
+                    closeLightbox();
+                }
+
+                if (event.key === "ArrowRight") {
+                    showImage(currentIndex + 1);
+                }
+
+                if (event.key === "ArrowLeft") {
+                    showImage(currentIndex - 1);
+                }
+
+            });
+
+
+        });
+
+    </script>
+
+</body>
+</html>

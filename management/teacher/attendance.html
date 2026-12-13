@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Attendance | Teacher Panel</title><link rel="stylesheet" href="../css/teacher.css"></head>
+<body><div class="layout"><aside class="sidebar" id="sidebar"><div class="brand">BFIS <span>TEACHER PORTAL</span></div><div class="nav-title">TEACHER MENU</div><nav class="nav"><a class="" href="dashboard.html">Dashboard</a><a class="active" href="attendance.html">Attendance</a><a class="" href="exams.html">Exams</a><a class="" href="homework.html">Homework</a><a class="" href="my-classes.html">My Classes</a><a class="" href="results.html">Results</a><a class="" href="profile.html">Profile</a></nav><div class="nav-title">BRIGHT FUTURE INTERNATIONAL SCHOOL</div></aside>
+<main class="main"><header class="topbar"><div style="display:flex;align-items:center;gap:12px"><button class="btn menu-btn" onclick="toggleMenu()">☰</button><div><h1>Attendance</h1><div class="muted">Mark and review student attendance.</div></div></div><div class="teacher-chip">👩‍🏫 <strong id="topTeacher">Teacher</strong></div></header>
+<div class="notice">Demo mode: attendance is saved in this browser only. Select a class and date, then mark each student's status.</div>
+<section class="panel"><div class="panel-head"><h3>Mark Attendance</h3><button class="btn" onclick="saveAttendance()">Save Attendance</button></div>
+<div class="toolbar"><select id="attClass"><option>Class 8 - A</option><option>Class 8 - B</option><option>Class 9 - A</option><option>Class 10 - A</option></select><input class="field" type="date" id="attDate"></div>
+<div class="table-wrap"><table><thead><tr><th>Roll No.</th><th>Student Name</th><th>Attendance Status</th></tr></thead><tbody id="attendanceRows"></tbody></table></div></section>
+<section class="panel"><h3>Recent Attendance Records</h3><div class="table-wrap"><table><thead><tr><th>Date</th><th>Class</th><th>Present</th><th>Absent</th></tr></thead><tbody id="attendanceHistory"></tbody></table></div></section>
+</main></div>
+<script src="../js/teacher.js"></script></body></html>
